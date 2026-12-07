@@ -45,7 +45,7 @@ Check the wallet:
 vapi balance --json
 ```
 
-- **No wallet yet** (`No wallet yet. Run vapi init.`). Ask the user to run `vapi setup` in their own terminal. It creates the device vault, shows the recovery phrase to them, and links the wallet to their owner wallet. If the user asks you to create it, `vapi init --json` does so with the phrase hidden; the user then runs `vapi backup` in their terminal before funding it. Never ask for, print or store the phrase.
+- **No wallet yet** (`No wallet yet. Run vapi init.`). Ask the user to run `vapi setup` in their own terminal. It creates the device vault, shows the recovery phrase to them, and links the wallet to their owner wallet. If the user asks you to create it, run `vapi setup --json` instead: it performs the same onboarding with the phrase hidden; the user then runs `vapi backup` in their terminal before funding it. Never ask for, print or store the phrase.
 - **Balance is zero.** Run `vapi fund`. It opens a page where the user pays by card, sends USDC on Base from a wallet, or bridges from another chain.
 - **Caps.** A new account may spend $0.10 per call and $1.00 per day. `vapi accounts caps <account>` shows the current values.
 
